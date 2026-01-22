@@ -131,7 +131,7 @@
 
 - ## Clean and responsive layout
 
-#🛠️ Project Workflow
+# 🛠️ Project Workflow
 
 ## 1. Data Collection
 ## 2. Data Cleaning & Preprocessing
@@ -190,4 +190,5 @@ Udemy_Course_Predictor/
 # 👤 Author
 
 ## Shantanu Deshmukh
+
 ### Developed with ❤️ using Machine Learning & Streamlit
