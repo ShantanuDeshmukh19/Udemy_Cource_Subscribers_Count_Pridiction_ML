@@ -147,13 +147,19 @@
 
 Udemy_Course_Predictor/
 │
-├── app.py                     # Streamlit application
-├── model.pkl                  # Trained ML model
-├── features.pkl               # Feature list
-├── evaluation_data.pkl        # Actual vs predicted data
-├── cleaned_udemy_data.csv     # Cleaned dataset
-├── README.md                  # Project documentation
-└── Udemy_Project.ipynb        # Analysis & training notebook
+├── app.py 
+
+├── model.pkl
+
+├── features.pkl 
+
+├── evaluation_data.pkl 
+
+├── cleaned_udemy_data.csv 
+
+├── README.md          
+
+└── Udemy_Project.ipynb        
 
 
 # 🧪 Model Deployment Notes
@@ -192,3 +198,4 @@ Udemy_Course_Predictor/
 ## Shantanu Deshmukh
 
 ### Developed with ❤️ using Machine Learning & Streamlit
+
